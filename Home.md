@@ -13,6 +13,7 @@ MongoDB: https://www.mongodb.com/download-center#community
 ```batch
 mkdir website
 cd website
+git clone https://github.com/Kinrany/website.git
 npm install
 mkdir ./data/db
 ```
@@ -24,7 +25,5 @@ mkdir ./data/db
 node server.js
 ```
 
-> Windows:
-
-> Для удобства запуска MongoDB есть скрипт `mongodb_start.bat`.
+> Для удобства запуска MongoDB на Windows есть скрипт `mongodb_start.bat`.
 > Для его использования нужно добавить `<MongoDB installation path>/bin/` в PATH. (Например, с помощью [PathEditor](https://patheditor2.codeplex.com/)).
